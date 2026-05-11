@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONSTER ENERGY | UNLEASH THE BEAST</title>
+    <style>
+        /* MONSTER ENERGY - NOTEPAD EDITABLE SOURCE
+           Primary Color: #30ff00 (Toxic Green)
+        */
+        :root {
+            --monster-green: #30ff00;
+            --bg-black: #000000;
+            --card-gray: #111111;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Impact', 'Arial Black', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-black);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--monster-green);
+            background: black;
+        }
+
+        .logo {
+            color: var(--monster-green);
+            font-size: 2.5rem;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1622543925917-763c34d15384?auto=format&fit=crop&q=80&w=1000') no-repeat center/cover;
+        }
+
+        .hero h1 {
+            font-size: clamp(4rem, 15vw, 9rem);
+            line-height: 0.8;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px var(--monster-green);
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            color: var(--monster-green);
+            letter-spacing: 5px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background: var(--monster-green);
+            color: black;
+            padding: 20px 60px;
+            font-size: 1.5rem;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 0 15px var(--monster-green);
+        }
+
+        .cta-button:hover {
+            transform: scale(1.1) rotate(2deg);
+            background: white;
+        }
+
+        /* --- THE CLAW BANNER --- */
+        .ticker {
+            background: var(--monster-green);
+            color: black;
+            padding: 10px 0;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .ticker-text {
+            display: inline-block;
+            font-size: 1.2rem;
+            animation: scroll 20s linear infinite;
+        }
+
+        @keyframes scroll {
+            from { transform: translateX(100%); }
+            to { transform: translateX(-100%); }
+        }
+
+        /* --- PRODUCTS --- */
+        .products {
+            padding: 100px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: var(--card-gray);
+            padding: 50px;
+            text-align: center;
+            border-left: 5px solid var(--monster-green);
+            transition: 0.4s;
+        }
+
+        .product-card:hover {
+            background: #222;
+            transform: translateY(-10px);
+        }
+
+        .product-card h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--monster-green);
+        }
+
+        /* --- TRUST SECTION --- */
+        .trust {
+            padding: 80px 20px;
+            background: #080808;
+            text-align: center;
+        }
+
+        .trust h2 {
+            font-size: 3rem;
+            margin-bottom: 40px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .stat-item {
+            font-size: 1.2rem;
+        }
+
+        .stat-item span {
+            display: block;
+            font-size: 3rem;
+            color: var(--monster-green);
+        }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid #333;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MONSTER</div>
+        <div style="font-size: 0.8rem; letter-spacing: 2px;">ENERGY</div>
+    </nav>
+
+    <section class="hero">
+        <p>LIFESTYLE in a CAN</p>
+        <h1>UNLEASH <br>THE BEAST.</h1>
+        <a href="#shop" class="cta-button">GRAB A CAN</a>
+    </section>
+
+    <div class="ticker">
+        <div class="ticker-text">
+            MOTO-GP SPONSOR --- ESPORTS FUEL --- X-GAMES OFFICIAL --- NEW FLAVOR: ULTRA VIOLET --- MONSTER ENERGY CLAW ---
+        </div>
+    </div>
+
+    <section class="products" id="shop">
+        <div class="product-card">
+            <h2>ORIGINAL</h2>
+            <p>The OG. Smooth, easy to drink, and refreshes the soul.</p>
+            <button class="cta-button" style="margin-top:20px; padding: 10px 30px; font-size: 1rem;">ADD TO CART</button>
+        </div>
+
+        <div class="product-card">
+            <h2>ZERO ULTRA</h2>
+            <p>Zero Sugar. Lighter tasting, sparkling refreshment.</p>
+            <button class="cta-button" style="margin-top:20px; padding: 10px 30px; font-size: 1rem;">ADD TO CART</button>
+        </div>
+
+        <div class="product-card">
+            <h2>MANGO LOCO</h2>
+            <p>A heavenly blend of exotic juices to attract the most stubborn spirits.</p>
+            <button class="cta-button" style="margin-top:20px; padding: 10px 30px; font-size: 1rem;">ADD TO CART</button>
+        </div>
+    </section>
+
+    <section class="trust">
+        <h2>TRUSTED BY THE ELITE</h2>
+        <div class="stats">
+            <div class="stat-item"><span>500+</span>Pro Athletes</div>
+            <div class="stat-item"><span>100+</span>Gaming Wins</div>
+            <div class="stat-item"><span>BILLIONS</span>Cans Unleashed</div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 MONSTER ENERGY COMPANY. RE-IMAGINED BY YOU.
+    </footer>
+
+</body>
+</html>
